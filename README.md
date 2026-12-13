@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Atelier Wakfu" width="420"></p>
+
 # Atelier Wakfu — téléchargements
 
 Outil de fan **non officiel** pour WAKFU : créateur de build, encyclopédie, HDV. Marche sans Internet.
